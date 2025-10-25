@@ -7,6 +7,19 @@ def try_again(choice):
         print("Thank you!")
 
 
+# Voting eligibility checker
+def voting_eligibility_checker(choice):
+    print("Voting Eligibility Checker.")
+    birth_year = int(input("Enter birth year: "))
+    age = 2025 - birth_year
+    print(f"Your age: {age}")
+    print("You are eligible to vote" if age >=
+          18 else "You are not eligible to vote")
+
+    # call it for ask to try again
+    try_again(choice)
+
+
 # Math expression
 def math_expression(choice):
     print("Math expression.")
@@ -165,6 +178,8 @@ def choice_project(choice):
         electric_bill_estimator(choice)
     elif choice == 9:
         math_expression(choice)
+    elif choice == 10:
+        voting_eligibility_checker(choice)
     else:
         print("Thank you!")
 
