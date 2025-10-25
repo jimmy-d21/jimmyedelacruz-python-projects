@@ -17,7 +17,6 @@ def choice_project(choice):
         calculate_perimeter()
     else:
         print("Thank you!")
-        exit()
 
 
 # start the program
