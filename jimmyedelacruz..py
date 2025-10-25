@@ -1,165 +1,161 @@
-# funtion to ask if you want to try again
+# Function to ask if you want to try again
 def try_again(choice):
     again = input("Do you want to try again? (yes/no): ").lower()
     if again == "yes":
         choice_project(choice)
     else:
-        print("Thank you!")
+        print("Thank you for using this program! Goodbye!")
 
 
 # Voting eligibility checker
 def voting_eligibility_checker(choice):
-    print("Voting Eligibility Checker.")
+    print("--- Voting Eligibility Checker ---")
     birth_year = int(input("Enter birth year: "))
     age = 2025 - birth_year
     print(f"Your age: {age}")
-    print("You are eligible to vote" if age >=
-          18 else "You are not eligible to vote")
+    # Inline conditional
+    print("You are eligible to vote." if age >=
+          18 else "You are not eligible to vote yet.")
 
-    # call it for ask to try again
     try_again(choice)
 
 
 # Math expression
 def math_expression(choice):
-    print("Math expression.")
+    print("--- Math Expression ---")
     x = float(input("Enter value for x: "))
     y = float(input("Enter value for y: "))
     z = float(input("Enter value for z: "))
     expression = x ** 2 + y / 2 - z * 3
     print(f"Expression result: {expression}")
     # Inline conditional
-    print("Result is negative" if expression < 0 else "Result is positive")
+    print("The result is negative." if expression <
+          0 else "The result is positive or zero.")
 
-    # call it for ask to try again
     try_again(choice)
 
 
 # Electricity bill estimator
 def electric_bill_estimator(choice):
-    print("Electricity Bill Estimator.")
-    kWh = float(input("Enter kWh used:"))
+    print("--- Electricity Bill Estimator ---")
+    kWh = float(input("Enter kWh used: "))
     rate = 11.25
     fixed_charge = 50
     bill = (kWh * rate) + fixed_charge
     print(f"Estimated bill: ₱{bill}")
     # Inline conditional
-    print("Bill is over ₱1,000" if bill >
-          1000 else "Bill is lower or equal ₱1,000")
+    print("Your bill is over ₱1,000." if bill >
+          1000 else "Your bill is ₱1,000 or below.")
 
-    # call it for ask to try again
     try_again(choice)
 
 
 # BMI calculator
 def calculate_bmi(choice):
-    print("BMI calculator")
-    weight = float(input("Plase enter the weight (kg): "))
-    height = float(input("Plase enter the height (m): "))
+    print("--- BMI Calculator ---")
+    weight = float(input("Please enter your weight (kg): "))
+    height = float(input("Please enter your height (m): "))
     bmi = weight / (height ** 2)
-    print(f"BMI: {bmi}")
+    print(f"Your BMI: {bmi}")
     # Inline conditional
     print(
         f"{'Underweight' if bmi < 18.5 else 'Normal weight' if bmi < 25 else 'Overweight' if bmi < 30 else 'Obese'}"
     )
 
-    # call it for ask to try again
     try_again(choice)
 
 
-# Basic grade evaluate
+# Basic grade evaluator
 def grade_evaluate(choice):
-    print("Basic grade evaluate.")
-    first_subject = int(input("Please enter the first grade: "))
-    second_subject = int(input("Please enter the second grade: "))
-    third_subject = int(input("Please enter the third grade: "))
-    total_avarage = (first_subject + second_subject + third_subject) / 3
-    print(f"Total Average: {total_avarage}")
+    print("--- Grade Evaluator ---")
+    first_subject = int(input("Enter the first grade: "))
+    second_subject = int(input("Enter the second grade: "))
+    third_subject = int(input("Enter the third grade: "))
+    total_average = (first_subject + second_subject + third_subject) / 3
+    print(f"Total Average: {total_average}")
     # Inline conditional
-    print(f"Congrats you passed!" if total_avarage >= 75 else "You failed!")
+    print("Congratulations! You passed!" if total_average >=
+          75 else "Sorry, you failed. Keep trying!")
 
-    # call it for ask to try again
     try_again(choice)
 
 
-# funtion to calculate the Shopping discount
+# Shopping discount calculator
 def shopping_discount(choice):
-    print("Shopping Discount.")
-    food = input("Please enter any food: ")
-    quantity = float(input("Please enter quantity: "))
-    price = float(input("Please enter the price: "))
+    print("--- Shopping Discount ---")
+    food = input("Enter the item you purchased: ")
+    quantity = float(input("Enter quantity: "))
+    price = float(input("Enter the price per item: "))
     discount = 0.85  # 15% discount
     total = (quantity * price) * discount
-    print(f"Thank you! for buyying {food} your total purchase {total}")
+    print(
+        f"Thank you for buying {food}! Your total after discount is ₱{total}.")
     # Inline conditional
-    print(f"Discounted price is below 500" if total <
-          500 else "Discounted price is above 500")
+    print("Your discounted total is below ₱500."
+          if total < 500 else "Your discounted total is ₱500 or higher.")
 
-    # call it for ask to try again
     try_again(choice)
 
 
-# funtion to calculate the calculate speed
+# Speed calculator
 def calculate_speed(choice):
-    print("Calculate Speed.")
-    distance = float(input("Please enter the distance : "))
-    time = float(input("Please enter the time: "))
+    print("--- Speed Calculator ---")
+    distance = float(input("Enter the distance (km): "))
+    time = float(input("Enter the time (hours): "))
     speed = distance / time
-    print(f"Speed: {speed}")
+    print(f"Speed: {speed} km/h")
     # Inline conditional
-    print(f"{'Speed is greater than 60' if speed > 60 else 'Speed is greater than or equal to 60'}")
+    print("You are driving over the speed limit (60 km/h)."
+          if speed > 60 else "You are within the safe speed limit.")
 
-    # call it for ask to try again
     try_again(choice)
 
 
-# funtion for pemdas expression
+# PEMDAS expression
 def pemdas_expression(choice):
-    print("PEMDAS Expression.")
+    print("--- PEMDAS Expression ---")
     a = int(input("Enter value for a: "))
     b = int(input("Enter value for b: "))
     c = int(input("Enter value for c: "))
     result = (a + b) * c / 2 - a % b
     print(f"Result: {result}")
     # Inline conditional
-    print("Result is divisible by 3" if result %
-          3 == 0 else "Result is not divisible by 3")
+    print("The result is divisible by 3."
+          if result % 3 == 0 else "The result is not divisible by 3.")
 
-    # call it for ask to try again
     try_again(choice)
 
 
-# funtion to calculate the area of the triangle
+# Area of a triangle
 def calculate_area_triangle(choice):
-    print("Compute the area of a triangle.")
-    base = float(input("Please enter the base: "))
-    height = float(input("Please enter the height: "))
+    print("--- Area of a Triangle ---")
+    base = float(input("Enter the base: "))
+    height = float(input("Enter the height: "))
     area = 0.5 * base * height
     print(f"Area: {area}")
     # Inline conditional
-    print(f"{'Area is more than 50' if area > 50 else 'Area is more than or equal to 50'}")
+    print("The area is greater than 50."
+          if area > 50 else "The area is 50 or less.")
 
-    # call it for ask to try again
     try_again(choice)
 
 
-# funtion to calculate the perimiter
+# Perimeter of a rectangle
 def calculate_perimeter(choice):
-    print("Compute the perimeter of a rectangle.")
-    length = float(input("Please enter the length: "))
-    width = float(input("Please enter the width: "))
+    print("--- Perimeter of a Rectangle ---")
+    length = float(input("Enter the length: "))
+    width = float(input("Enter the width: "))
     perimeter = 2 * (length + width)
     print(f"Perimeter: {perimeter}")
     # Inline conditional
-    print(f"{'Perimeter is more than 100' if perimeter > 100 else 'Perimeter is less than or equal to 100'}")
+    print("The perimeter is greater than 100."
+          if perimeter > 100 else "The perimeter is 100 or less.")
 
-    # call it for ask to try again
     try_again(choice)
 
 
-# choice the project
+# Main project choice handler
 def choice_project(choice):
-
     if choice == 1:
         calculate_perimeter(choice)
     elif choice == 2:
@@ -181,12 +177,12 @@ def choice_project(choice):
     elif choice == 10:
         voting_eligibility_checker(choice)
     else:
-        print("Thank you!")
+        print("Thank you for using this program!")
 
 
-# start the program
+# Program start
 def start_program():
-    print("Python list choices: ")
+    print("=== Python Mini Projects ===")
     print("1. Perimeter of a Rectangle")
     print("2. Area of a Triangle")
     print("3. PEMDAS Expression")
@@ -199,10 +195,9 @@ def start_program():
     print("10. Voting Eligibility")
     print("0. Exit")
 
-    choice = int(input("Please select any number: "))
-
+    choice = int(input("Please select a number (0–10): "))
     choice_project(choice)
 
 
-# call it for starting the program
+# Run the program
 start_program()
