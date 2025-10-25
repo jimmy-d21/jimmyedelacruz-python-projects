@@ -7,6 +7,18 @@ def try_again(choice):
         print("Thank you!")
 
 
+# Electricity bill estimator
+def electric_bill_estimator(choice):
+    print("Electricity Bill Estimator.")
+    kWh = float(input("Enter kWh used:"))
+    rate = 11.25
+    fixed_charge = 50
+    bill = (kWh * rate) + fixed_charge
+    print(f"Estimated bill: ₱{bill}")
+    print("Bill is over ₱1,000" if bill >
+          1000 else "Bill is lower or equal ₱1,000")
+
+
 # BMI calculator
 def calculate_bmi(choice):
     print("BMI calculator")
