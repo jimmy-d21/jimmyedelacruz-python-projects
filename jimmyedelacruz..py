@@ -4,7 +4,36 @@ def try_again(choice):
     if again == "yes":
         choice_project(choice)
     else:
-        print("thank you")
+        print("Thank you!")
+
+
+def calculate_speed(choice):
+    print("Calculate Speed.")
+    distance = float(input("Please enter the distance : "))
+    time = float(input("Please enter the time: "))
+    speed = distance / time
+    print(f"Speed: {speed}")
+    # Inline conditional
+    print(f"{'Speed is greater than 60' if speed > 60 else 'Speed is greater than or equal to 60'}")
+
+    # call it for ask to try again
+    try_again(choice)
+
+
+# funtion for pemdas expression
+def pemdas_expression(choice):
+    print("PEMDAS expression.")
+    a = int(input("Enter value for a: "))
+    b = int(input("Enter value for b: "))
+    c = int(input("Enter value for c: "))
+    result = (a + b) * c / 2 - a % b
+    print(f"Result: {result}")
+    # Inline conditional
+    print("Result is divisible by 3" if result %
+          3 == 0 else "Result is not divisible by 3")
+
+    # call it for ask to try again
+    try_again(choice)
 
 
 # funtion to calculate the area of the triangle
@@ -14,7 +43,7 @@ def calculate_area_triangle(choice):
     height = float(input("Please enter the height: "))
     area = 0.5 * base * height
     print(f"Area: {area}")
-    # inline conditional
+    # Inline conditional
     print(f"{'Area is more than 50' if area > 50 else 'Area is more than or equal to 50'}")
 
     # call it for ask to try again
@@ -28,7 +57,7 @@ def calculate_perimeter(choice):
     width = float(input("Please enter the width: "))
     perimeter = 2 * (length + width)
     print(f"Perimeter: {perimeter}")
-    # inline conditional
+    # Inline conditional
     print(f"{'Perimeter is more than 100' if perimeter > 100 else 'Perimeter is less than or equal to 100'}")
 
     # call it for ask to try again
@@ -42,6 +71,10 @@ def choice_project(choice):
         calculate_perimeter(choice)
     elif choice == 2:
         calculate_area_triangle(choice)
+    elif choice == 3:
+        pemdas_expression(choice)
+    elif choice == 4:
+        calculate_speed(choice)
     else:
         print("Thank you!")
 
