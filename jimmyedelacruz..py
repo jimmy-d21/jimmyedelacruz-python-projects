@@ -7,6 +7,24 @@ def try_again(choice):
         print("Thank you!")
 
 
+# funtion to calculate the Shopping discount
+def shopping_discount(choice):
+    print("Shopping Discount.")
+    food = input("Please enter any food: ")
+    quantity = float(input("Please enter quantity: "))
+    price = float(input("Please enter the price: "))
+    discount = 0.85  # 15% discount
+    total = (quantity * price) * discount
+    print(f"Thank you! for buyying {food} your total purchase {total}")
+    # Inline conditional
+    print(f"Discounted price is below 500" if total <
+          500 else "Discounted price is above 500")
+
+    # call it for ask to try again
+    try_again(choice)
+
+
+# funtion to calculate the calculate speed
 def calculate_speed(choice):
     print("Calculate Speed.")
     distance = float(input("Please enter the distance : "))
@@ -22,7 +40,7 @@ def calculate_speed(choice):
 
 # funtion for pemdas expression
 def pemdas_expression(choice):
-    print("PEMDAS expression.")
+    print("PEMDAS Expression.")
     a = int(input("Enter value for a: "))
     b = int(input("Enter value for b: "))
     c = int(input("Enter value for c: "))
@@ -75,6 +93,9 @@ def choice_project(choice):
         pemdas_expression(choice)
     elif choice == 4:
         calculate_speed(choice)
+    elif choice == 5:
+        shopping_discount(choice)
+
     else:
         print("Thank you!")
 
