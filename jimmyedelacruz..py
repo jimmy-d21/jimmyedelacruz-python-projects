@@ -7,6 +7,22 @@ def try_again(choice):
         print("Thank you!")
 
 
+# BMI calculator
+def calculate_bmi(choice):
+    print("BMI calculator")
+    weight = float(input("Plase enter the weight (kg): "))
+    height = float(input("Plase enter the height (m): "))
+    bmi = weight / (height ** 2)
+    print(f"BMI: {bmi}")
+    # Inline conditional
+    print(
+        f"{'Underweight' if bmi < 18.5 else 'Normal weight' if bmi < 25 else 'Overweight' if bmi < 30 else 'Obese'}"
+    )
+
+    # call it for ask to try again
+    try_again(choice)
+
+
 # Basic grade evaluate
 def grade_evaluate(choice):
     print("Basic grade evaluate.")
@@ -112,6 +128,8 @@ def choice_project(choice):
         shopping_discount(choice)
     elif choice == 6:
         grade_evaluate(choice)
+    elif choice == 7:
+        calculate_bmi(choice)
     else:
         print("Thank you!")
 
