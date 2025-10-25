@@ -1,5 +1,23 @@
 
 
+# funtion to calculate the perimiter
+def calculate_perimeter():
+    length = float(input("Please enter the length: "))
+    width = float(input("Please enter the width: "))
+    perimeter = 2 * (length + width)
+    print(f"Perimeter: {perimeter}")
+    # inline conditional
+    print(f"{'Perimeter is more than 100' if perimeter > 100 else 'Perimeter is less than or equal to 100'}")
+
+
+# choice the project
+def choice_project(choice):
+
+    if choice == 1:
+        calculate_perimeter()
+
+
+# start the program
 def start_program():
     print("Python list choices: ")
     print("1. Perimeter of a Rectangle")
@@ -16,7 +34,8 @@ def start_program():
 
     choice = int(input("Please select number: "))
 
-    print(choice)
+    choice_project(choice)
 
 
+# call it for starting the program
 start_program()
