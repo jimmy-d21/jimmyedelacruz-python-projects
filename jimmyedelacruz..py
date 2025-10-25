@@ -7,6 +7,21 @@ def try_again(choice):
         print("Thank you!")
 
 
+# Math expression
+def math_expression(choice):
+    print("Math expression.")
+    x = float(input("Enter value for x: "))
+    y = float(input("Enter value for y: "))
+    z = float(input("Enter value for z: "))
+    expression = x ** 2 + y / 2 - z * 3
+    print(f"Expression result: {expression}")
+    # Inline conditional
+    print("Result is negative" if expression < 0 else "Result is positive")
+
+    # call it for ask to try again
+    try_again(choice)
+
+
 # Electricity bill estimator
 def electric_bill_estimator(choice):
     print("Electricity Bill Estimator.")
@@ -15,8 +30,12 @@ def electric_bill_estimator(choice):
     fixed_charge = 50
     bill = (kWh * rate) + fixed_charge
     print(f"Estimated bill: ₱{bill}")
+    # Inline conditional
     print("Bill is over ₱1,000" if bill >
           1000 else "Bill is lower or equal ₱1,000")
+
+    # call it for ask to try again
+    try_again(choice)
 
 
 # BMI calculator
@@ -142,6 +161,10 @@ def choice_project(choice):
         grade_evaluate(choice)
     elif choice == 7:
         calculate_bmi(choice)
+    elif choice == 8:
+        electric_bill_estimator(choice)
+    elif choice == 9:
+        math_expression(choice)
     else:
         print("Thank you!")
 
