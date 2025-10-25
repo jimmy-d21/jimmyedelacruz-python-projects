@@ -7,6 +7,21 @@ def try_again(choice):
         print("Thank you!")
 
 
+# Basic grade evaluate
+def grade_evaluate(choice):
+    print("Basic grade evaluate.")
+    first_subject = int(input("Please enter the first grade: "))
+    second_subject = int(input("Please enter the second grade: "))
+    third_subject = int(input("Please enter the third grade: "))
+    total_avarage = (first_subject + second_subject + third_subject) / 3
+    print(f"Total Average: {total_avarage}")
+    # Inline conditional
+    print(f"Congrats you passed!" if total_avarage >= 75 else "You failed!")
+
+    # call it for ask to try again
+    try_again(choice)
+
+
 # funtion to calculate the Shopping discount
 def shopping_discount(choice):
     print("Shopping Discount.")
@@ -95,7 +110,8 @@ def choice_project(choice):
         calculate_speed(choice)
     elif choice == 5:
         shopping_discount(choice)
-
+    elif choice == 6:
+        grade_evaluate(choice)
     else:
         print("Thank you!")
 
